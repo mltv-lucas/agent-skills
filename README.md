@@ -33,6 +33,13 @@ chmod +x install.sh
 ./install.sh all        # Installs everything (default)
 ```
 
+### How `install.sh` Handles Existing Skills (Safe by Default)
+`install.sh` creates **per-skill symlinks** rather than overwriting your entire `skills/` folder:
+- **Other existing skills (different names)**: Untouched — they coexist side-by-side.
+- **Same-name real folder**: Never deleted or overwritten blindly — moved safely to `~/.agent-skills-backups/<timestamp>/<skill-name>` before creating the symlink.
+- **Same-name symlink**: Skipped if already pointing to this repo; updated if pointing elsewhere.
+- **Broken symlinks from this repo**: Automatically cleaned up when a skill is moved or renamed.
+
 ## Included Skills
 
 | Category | Skill | Description | Local Config? |
