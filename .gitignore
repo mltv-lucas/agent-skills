@@ -1,0 +1,40 @@
+# ==============================================================================
+# Private / Machine-Local Skill Configs (NEVER commit)
+# ==============================================================================
+**/config.local.yaml
+**/config.local.yml
+**/config.local.json
+**/config.local.toml
+**/*.local.*
+
+# Environment variables & secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Keys, tokens, certificates & credentials
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+**/*.secret
+**/*.secret.*
+**/secrets/
+**/credentials*.json
+**/client_secret*.json
+**/token*.json
+**/*oauth*.json
+
+# ==============================================================================
+# OS & Runtime Artifacts
+# ==============================================================================
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+*.swp
+*.swo
+.vscode/
+.idea/

@@ -1,0 +1,18 @@
+# Template for local personal settings — DO NOT put real emails/IDs here.
+# On first use, the agent will create `config.local.yaml` (gitignored) from this template.
+
+user_google_email: "you@gmail.com"
+default_language: "zh-HK"
+
+# Frequently used Google Drive folders for saving itineraries (optional)
+travel_folders:
+  - name: "Personal Travel"
+    folder_id: ""
+  - name: "Shared Travel"
+    folder_id: ""
+
+# Frequent travel companions for one-command sharing (optional)
+companions:
+  - name: "Companion Name"
+    email: "companion@gmail.com"
+    default_role: "writer" # reader | commenter | writer
