@@ -44,6 +44,7 @@ chmod +x install.sh
 
 | Category | Skill | Description | Local Config? |
 | :--- | :--- | :--- | :--- |
+| `common` | `qa-polish-loop` | Autonomous dual-agent user-perspective E2E QA & UI/UX polish loop (Web/Android/iOS) with screenshot tickets, Dev fixes, QA re-verification, and a Before/After visual review board (optional GitHub Issues sync). | No (optional overrides) |
 | `personal` | `travel-planner` | Plans multi-day itineraries from Google Maps list URLs + flight numbers and exports formatted Google Sheets. | Yes (`config.local.yaml`, auto-init on first run) |
 
 ## Adding a New Skill
